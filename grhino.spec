@@ -8,6 +8,11 @@ URL:		https://rhino.sourceforge.net/
 Source:		http://downloads.sourceforge.net/rhino/%{name}-%{version}.tar.gz
 Patch0:		grhino-0.16.0-gcc43.patch
 Patch1:		grhino-0.16.0-mdv-fix-str-fmt.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(libgnomeui-2.0)
 
 %description
