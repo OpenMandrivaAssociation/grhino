@@ -1,6 +1,6 @@
 Name:		grhino
 Version:	0.16.1
-Release:	2
+Release:	3
 Summary:	An Othello/Reversi chess with strong AI
 License:	GPLv2+
 Group:		Games/Boards
