@@ -25,8 +25,8 @@ the highest difficulty level.
 
 %prep
 %setup -q
-%patch0 -p0
-%patch1 -p1 -b .strfmt
+%patch 0 -p0
+%patch 1 -p1 -b .strfmt
 
 %build
 %configure2_5x --bindir=%{_gamesbindir}
